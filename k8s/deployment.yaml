@@ -15,6 +15,6 @@ spec:
       containers:
         - name: demo-app
           # Цей рядок автоматично замінює конвеєр GitHub Actions
-          image: ghcr.io/placeholder/gitops-manifests:initial
+          image: ghcr.io/misscountry/gitops-manifests:676e0da000bcb67d4aa523674e19c322e54576c5
           ports:
             - containerPort: 8080
